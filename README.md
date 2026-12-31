@@ -75,3 +75,13 @@ AgentPay Guard uses rule-based risk checks. It is an experimental payment-safety
 ## Hackathon Project
 
 Built for the Stellar hackathon.
+
+## Stellar Testnet Transaction Proof
+
+AgentPay Guard has successfully processed a payment on Stellar Testnet.
+
+**Verified transaction:**  
+[View successful Stellar Testnet transaction](https://stellar.expert/explorer/testnet/tx/1d81a3ca6c54ea310fe4cb2bccf9f7633efafdeff4f4471d24b03fd680348866)
+
+**Network:** Stellar Testnet  
+**Transaction status:** Submitted successfully
