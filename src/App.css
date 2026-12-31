@@ -349,27 +349,50 @@ footer {
 }
 
 /* Mobile responsiveness */
+/* Mobile responsiveness */
 @media (max-width: 600px) {
   .app {
     padding: 0 16px;
   }
 
   .navbar {
-    flex-wrap: wrap;
-    gap: 14px;
-  }
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
 
-  .nav-actions {
-    gap: 8px;
-  }
+.brand {
+  flex-shrink: 0;
+  font-size: 13px;
+}
 
-  .connect-button {
-    font-size: 12px;
-    padding: 10px 12px;
-  }
+.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+.network {
+  font-size: 9px;
+  padding: 6px 7px;
+  white-space: nowrap;
+}
+
+.nav-actions .connect-button {
+  width: auto;
+  font-size: 9px;
+  padding: 7px 8px;
+  white-space: nowrap;
+}
 
   .hero {
-    padding: 45px 0 30px;
+    padding: 28px 0 24px;
   }
 
   .hero h1 {
