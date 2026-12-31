@@ -46,7 +46,7 @@ AgentPay Guard adds a risk-assessment step before a Stellar payment is approved.
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone [YOUR_GITHUB_REPOSITORY_URL](https://github.com/ojoadesiletaofeek/-agentpay-guard.git)
 cd agentpay-guard
 ```
 
